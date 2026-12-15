@@ -1,6 +1,6 @@
 # Project knowledge
 
-This file gives Freebuff context about your project: goals, commands, conventions, and gotchas.
+This file gives AI coding agents context about your project: goals, commands, conventions, and gotchas.
 
 ## Quickstart
 

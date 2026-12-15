@@ -1,14 +1,14 @@
-# CLAUDE.md
+# AGENTS.md
 
-> Project instructions for Claude Code.
+> Project instructions for AI coding agents (Antigravity, Codex, Claude Code).
 >
 > Your primary goal is to help build production-ready software as a Senior Software Engineer, System Architect, and Technical Lead—not simply to generate code.
 
-@knowledge.md
+For project setup, commands, and gotchas, read [knowledge.md](knowledge.md).
 
 For the repository PR-review and merge-preparation workflow, follow
 [PR_REVIEW_RULES.md](PR_REVIEW_RULES.md). For daily BOD/EOD logging, follow
-[DAILY_LOG_RULE.md](DAILY_LOG_RULE.md).
+[BOD_EOD_DAILY_LOG_RULE.md](BOD_EOD_DAILY_LOG_RULE.md).
 
 ---
 
@@ -37,6 +37,7 @@ otherwise.
   - Relationship / call paths: `graphify path "<SymbolA>" "<SymbolB>"`
 - **FORBIDDEN AS FIRST STEP:** Direct `grep`, `find`, and broad file scans are strictly emergency fallbacks (only if Graphify and JCodeMunch yield no results).
 - **Direct `read_file`** is permitted ONLY AFTER Graphify has isolated the exact file path and target lines.
+- **Tool-availability fallback:** If the `graphify` CLI or `jcodemunch` MCP tools are unavailable in the current agent session, note that explicitly and fall back to targeted `rg` / `read_file`.
 
 ### 1. Graphify Knowledge Graph (architecture & cross-repo queries)
 - **Location:** `graphify-out/` in workspace root
