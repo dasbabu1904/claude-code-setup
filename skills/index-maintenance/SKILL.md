@@ -1,5 +1,5 @@
 ---
-name: dhee-index-maintenance
+name: index-maintenance
 description: >-
   Builds, updates, and verifies the central Graphify knowledge graph and
   per-repo JCodeMunch symbol indexes for Dhee LMS. Use when onboarding,

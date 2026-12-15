@@ -1,5 +1,5 @@
 ---
-name: dhee-issue-resolution
+name: issue-resolution
 description: >-
   Executes the gated Dhee LMS issue-resolution and PR review round workflow
   (read-only inspection, paired problem-explanation and solution-design docs,

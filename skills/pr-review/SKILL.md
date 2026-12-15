@@ -1,5 +1,5 @@
 ---
-name: dhee-pr-review
+name: pr-review
 description: >-
   Guides Dhee LMS pull request preparation, rebasing onto the target branch,
   deliberate conflict resolution, feature-only diff inspection, and evidence-based
@@ -14,7 +14,7 @@ Standard workflow for preparing, rebasing, verifying, and reviewing Dhee LMS pul
 
 ## Dependencies
 - **gh CLI**: Used to inspect PRs, review comments, and issues (`gh pr view`, `gh issue view`).
-- **dhee-issue-resolution** (when a PR receives `CHANGES_REQUESTED` or material review feedback): Treat each review round as a gated issue-resolution cycle.
+- **issue-resolution** (when a PR receives `CHANGES_REQUESTED` or material review feedback): Treat each review round as a gated issue-resolution cycle.
 
 ## Workflow
 
