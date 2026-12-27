@@ -442,10 +442,15 @@ Mention missing tests if they are not implemented.
 For service-level validation in the dev deployment environment, run:
 
 ```bash
-./deploy.sh test dev <service-name>
+./deploy.sh test dev <service-name> --unit        # unit tests
+./deploy.sh test dev <service-name> --integration # integration tests
+./deploy.sh test dev <service-name> --all         # full test suite
 ```
 
 Use the actual service name configured by the deployment repository.
+
+- **Do NOT** run `pytest` or service tests directly in a local Python `venv` instead of `./deploy.sh test dev <service-name> --<flag>`.
+- If running `./deploy.sh test dev <service-name> --<flag>` fails due to environment, permissions, or tooling issues, **stop and ask the user to run the exact command** instead of silently falling back to a local `venv`.
 
 ---
 
